@@ -1,1 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" data-artwork-status="pending"><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   data-artwork-status="pending"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="declined.svg"
+   inkscape:version="1.4.2 (ebf0e940, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="17.422498"
+     inkscape:cx="12.65605"
+     inkscape:cy="11.163726"
+     inkscape:window-width="1472"
+     inkscape:window-height="896"
+     inkscape:window-x="0"
+     inkscape:window-y="32"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg1" />
+  <path
+     style="fill:none;stroke:#000000;stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round"
+     d="m 19.081216,15.779528 -6.603376,-1e-6"
+     id="path1-9-0" />
+  <circle
+     style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-miterlimit:10;paint-order:fill markers stroke"
+     id="path1"
+     cx="15.779528"
+     cy="15.779528"
+     r="5.1692915" />
+  <g
+     id="g2"
+     transform="matrix(0.75000003,0,0,0.75000003,2.5892131,3.8780363)"
+     style="stroke-width:1.33333">
+    <circle
+       style="fill:#000000;stroke:none;stroke-width:1.33333;stroke-linecap:round;stroke-miterlimit:10;paint-order:fill markers stroke"
+       id="path2"
+       cx="5.3036761"
+       cy="2.8420777"
+       r="0.94488192" />
+    <circle
+       style="fill:#000000;stroke:none;stroke-width:1.33333;stroke-linecap:round;stroke-miterlimit:10;paint-order:fill markers stroke"
+       id="path2-4"
+       cx="8.1383219"
+       cy="2.8420777"
+       r="0.94488192" />
+    <circle
+       style="fill:#000000;stroke:none;stroke-width:1.33333;stroke-linecap:round;stroke-miterlimit:10;paint-order:fill markers stroke"
+       id="path2-0"
+       cx="10.972967"
+       cy="2.8420777"
+       r="0.94488192" />
+  </g>
+  <path
+     id="rect1-3"
+     style="fill:none;stroke:#000000;stroke-width:0.999996;stroke-linecap:round;stroke-miterlimit:10;paint-order:fill markers stroke"
+     d="m 8.8058527,17.358961 h -1.969073 c -2.0972225,0 -3.7856005,-1.688378 -3.7856005,-3.785601 V 6.8367797 c 0,-2.097223 1.688378,-3.785601 3.7856005,-3.785601 H 17.163221 c 2.097223,0 3.785601,1.688378 3.785601,3.785601 V 10.20507"
+     sodipodi:nodetypes="cssssssc"
+     inkscape:label="rect1-new" />
+</svg>
